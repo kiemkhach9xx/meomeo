@@ -11,7 +11,7 @@ document.documentElement.setAttribute('data-theme', savedTheme);
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter basename="/">
+    <BrowserRouter basename="/meomeo">
       <ThemeProvider>
         <App />
       </ThemeProvider>

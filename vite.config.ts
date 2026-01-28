@@ -4,8 +4,8 @@ import path from 'path';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  // Base path for the application
-  base: '/',
+  // GitHub Pages serves the site under /<repo>/ (repo = "meomeo")
+  base: '/meomeo/',
   plugins: [react()],
   resolve: {
     alias: {
